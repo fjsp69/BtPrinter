@@ -1,0 +1,13 @@
+{
+  "name": "PrintMaster Pro SDK",
+  "description": "Industrial Android Thermal Printing SDK & Management Dashboard. Supports ESC/POS, Bluetooth, TCP/IP, and Template Engine.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "network"
+  ],
+  "majorCapabilities": [
+    "Thermal Printing",
+    "ESC/POS Engine",
+    "SDK Service API"
+  ]
+}
